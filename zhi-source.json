@@ -1,0 +1,111 @@
+{
+ "name": "zhi 自建源",
+ "identifier": "com.zhi.customsource",
+ "subtitle": "为未匹配应用补的更新源",
+ "description": "收录 LaunchShield、AvPlay、iPadn，链接均指向官方发布。",
+ "iconURL": "",
+ "website": "",
+ "tintColor": "#007AFF",
+ "apps": [
+  {
+   "name": "AvPlay",
+   "bundleIdentifier": "com.javdb.avplay2",
+   "developerName": "anonymousjav",
+   "subtitle": "成人影音播放应用",
+   "localizedDescription": "面向成年人的影音播放应用。此处提供上游发布的未签名 iOS 安装包，需自行签名安装；上游仓库未提供应用源代码或开源许可证。\n\n项目主页：https://javrocket.top",
+   "iconURL": "https://javrocket.top/art/app_icon.png",
+   "tintColor": "#6B5CE7",
+   "category": "entertainment",
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   },
+   "releaseChannels": [
+    {
+     "track": "stable",
+     "releases": [
+      {
+       "version": "2.3.3",
+       "date": "2026-12-16",
+       "publishedAt": "2026-12-16T00:00:00Z",
+       "releasePublishedAt": "2026-12-16T00:00:00Z",
+       "prerelease": false,
+       "buildVersion": "2030303",
+       "buildNumber": "2030303",
+       "localizedDescription": "上游未填写本版更新说明，可到项目发布页查看。",
+       "downloadURL": "https://dl.javrocket.top/v2.3.3/2030303/AvPlay-2.3.3.ipa",
+       "size": 23481585,
+       "minOSVersion": "15.3",
+       "releaseTag": "v2.3.3",
+       "source": "https://javrocket.top"
+      }
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "version": "2.3.3",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T00:00:00Z",
+     "releasePublishedAt": "2026-12-16T00:00:00Z",
+     "prerelease": false,
+     "buildVersion": "2030303",
+     "buildNumber": "2030303",
+     "localizedDescription": "上游未填写本版更新说明，可到项目发布页查看。",
+     "downloadURL": "https://dl.javrocket.top/v2.3.3/2030303/AvPlay-2.3.3.ipa",
+     "size": 23481585,
+     "minOSVersion": "15.3",
+     "releaseTag": "v2.3.3",
+     "source": "https://javrocket.top"
+    }
+   ],
+   "version": "2.3.3",
+   "versionDate": "2026-12-16",
+   "versionDescription": "上游未填写本版更新说明，可到项目发布页查看。",
+   "downloadURL": "https://dl.javrocket.top/v2.3.3/2030303/AvPlay-2.3.3.ipa",
+   "size": 23481585,
+   "minOSVersion": "15.3"
+  },
+  {
+   "name": "iPadn",
+   "bundleIdentifier": "app.local.iPadn",
+   "developerName": "mengangs",
+   "subtitle": "下载 App Store 的历史版本与已下架应用",
+   "localizedDescription": "在 iPhone 与 iPad 上搜索、下载并安装你已拥有的应用——包括历史版本与已下架应用，支持区域价格比较与原生安装。支持 iPhone、iPad、Apple TV 与 Mac 应用，提供 11 种语言。",
+   "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/icon.webp",
+   "tintColor": "#111111",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "2.3.5",
+     "date": "2026-11-23T15:22:43Z",
+     "localizedDescription": "## iPadn 2.3.5\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常",
+     "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
+     "size": 49971723,
+     "minOSVersion": "17.0"
+    }
+   ]
+  },
+  {
+   "name": "LaunchShield",
+   "bundleIdentifier": "com.sociart.launchshield",
+   "developerName": "soci-art",
+   "subtitle": "清除各 App 开屏广告素材",
+   "localizedDescription": "找出其他应用缓存的开屏广告素材，备份后清零冻结，让开屏不再弹广告。需 iOS 17+。",
+   "iconURL": "https://raw.githubusercontent.com/soci-art/LaunchShield/main/IconDesigns/icon.png",
+   "tintColor": "#111111",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "0.4.3",
+     "date": "2026-12-14T20:29:13Z",
+     "localizedDescription": "官方最新正式版",
+     "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
+     "size": 3335519,
+     "minOSVersion": "17.0"
+    }
+   ]
+  }
+ ],
+ "news": []
+}
